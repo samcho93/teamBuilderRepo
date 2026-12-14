@@ -1,0 +1,15 @@
+{
+  "team": "레트로 게임 개발팀",
+  "status": "completed",
+  "tasks": 5,
+  "done": 5,
+  "files": 24,
+  "bytes": 203381,
+  "appVersion": "2.1.0",
+  "prompt": "Win3.1에 내장되어 있던 지뢰찾기 게임 개발.\n웹페이지 형식의 실행가능한 형태로 구성.",
+  "shareId": "smxn9i2as9xfk",
+  "title": "지뢰찾기 게임",
+  "size": 58759,
+  "sharedAt": "2026-12-14T12:41:48.727Z",
+  "from": "AI-SAMDORI"
+}
