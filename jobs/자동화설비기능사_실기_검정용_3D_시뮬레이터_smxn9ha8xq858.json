@@ -1,0 +1,15 @@
+{
+  "team": "자동화장비 3D 시뮬레이터 개발 팀",
+  "status": "completed",
+  "tasks": 7,
+  "done": 7,
+  "files": 278,
+  "bytes": 48414297,
+  "appVersion": "2.1.0",
+  "prompt": "자동화설비기능사 실기 검정용 3D 시뮬레이터\nThree.js를 이용한 자동화설비용 장비 구현, 자동화설비 기능사.step 파일 활용\nMELSEC PLC와 연동되어 구동가능.\n레더 편집이 가능한 창과 시뮬레이터 창을 배치\n연습용 레더 프로그램 제공. 예제 3회이상 제공.\nGX-Works2의 시뮬레이터와 연동되어 3D 시뮬레이터가 동작 가능하도록 구현.\nGX-Works2와 MXComponent와 연결되도록 구성.",
+  "shareId": "smxn9ha8xq858",
+  "title": "자동화설비기능사 실기 검정용 3D 시뮬레이터",
+  "size": 21759600,
+  "sharedAt": "2026-12-14T12:41:16.876Z",
+  "from": "AI-SAMDORI"
+}
