@@ -1,0 +1,15 @@
+{
+  "team": "자동화장비 3D 시뮬레이터 개발 팀",
+  "status": "completed",
+  "tasks": 7,
+  "done": 7,
+  "files": 52,
+  "bytes": 90446132,
+  "appVersion": "2.1.0",
+  "prompt": "멜섹 PLC의 래더를 프롬프트로 생성할 수 있는 에이전트.\n생성된 래더는 래더도를 표시하고, \n동작에 맞는 스위치, 램프, 실린더 등을 3D로 구현하여 시뮬레이션이 가능하도록 구성.",
+  "shareId": "smxn9fsz6zez7",
+  "title": "멜섹 PLC 래더 생성 에이전트 개발",
+  "size": 28304365,
+  "sharedAt": "2026-12-14T12:40:07.101Z",
+  "from": "AI-SAMDORI"
+}
